@@ -1,420 +1,776 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="light dark">
-    <meta name="theme-color" content="#087f8c">
-    <meta name="description" content="Webmatte Soluções Web: desenvolvimento de software para saúde, integração RNDS e SUS Digital, prontuário eletrônico e bioinformática. Atendimento em Viamão/RS e todo o Brasil.">
-    <meta name="author" content="Webmatte Soluções Web">
-    <meta name="keywords" content="informática em saúde, bioinformática, biotecnologia, RNDS, SUS Digital, desenvolvimento de software">
-    <title>Webmatte Soluções Web | Software para saúde, RNDS e biotecnologia</title>
-    <link rel="canonical" href="https://webmatte.com.br/">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-    <link rel="alternate" hreflang="pt-BR" href="https://webmatte.com.br/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#087f8c">
+<title>Webmatte Soluções Web | Healthtech, aplicativos e jogos</title>
+<meta name="description" content="Webmatte Soluções Web: tecnologia com propósito em três frentes — software para saúde (Healthtech), aplicativos para o dia a dia e jogos educativos. Viamão/RS, atendimento em todo o Brasil.">
+<meta name="author" content="Webmatte Soluções Web">
+<link rel="canonical" href="https://webmatte.com.br/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 
-    <!-- Open Graph / redes sociais -->
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:site_name" content="Webmatte Soluções Web">
-    <meta property="og:title" content="Webmatte Soluções Web | Tecnologia para saúde e biotecnologia">
-    <meta property="og:description" content="Software, integração RNDS e SUS Digital, prontuários e bioinformática para clínicas, laboratórios, hospitais e pesquisa.">
-    <meta property="og:url" content="https://webmatte.com.br/">
-    <meta property="og:image" content="https://webmatte.com.br/assets/img/og-webmatte.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Webmatte Soluções Web: software para saúde, RNDS e biotecnologia">
-    <meta name="twitter:image" content="https://webmatte.com.br/assets/img/og-webmatte.jpg">
-    <meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Webmatte Soluções Web">
+<meta property="og:title" content="Webmatte Soluções Web | Healthtech, aplicativos e jogos">
+<meta property="og:description" content="Software para saúde, aplicativos e jogos educativos. Uma empresa, três frentes, o mesmo cuidado com pessoas.">
+<meta property="og:url" content="https://webmatte.com.br/">
+<meta property="og:image" content="https://webmatte.com.br/assets/img/og-webmatte.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://webmatte.com.br/assets/img/og-webmatte.jpg">
 
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@graph": [
-                {
-                    "@type": ["Organization", "LocalBusiness"],
-                    "@id": "https://webmatte.com.br/#organization",
-                    "name": "Webmatte Soluções Web",
-                    "url": "https://webmatte.com.br/",
-                    "logo": "https://webmatte.com.br/assets/img/logo_transparent_background.png",
-                    "image": "https://webmatte.com.br/assets/img/logo_transparent_background.png",
-                    "description": "Desenvolvimento de software, integração RNDS e SUS Digital, sistemas para saúde e bioinformática.",
-                    "email": "contato@webmatte.com.br",
-                    "telephone": "+55-51-98575-5997",
-                    "address": {
-                        "@type": "PostalAddress",
-                        "streetAddress": "Rua Vinte e Cinco de Janeiro, 78",
-                        "addressLocality": "Viamão",
-                        "addressRegion": "RS",
-                        "addressCountry": "BR"
-                    },
-                    "areaServed": "BR",
-                    "knowsAbout": ["Informática em saúde", "RNDS", "SUS Digital", "HL7 FHIR", "Prontuário eletrônico", "Bioinformática", "Biotecnologia", "LGPD"]
-                },
-                {
-                    "@type": "WebSite",
-                    "@id": "https://webmatte.com.br/#website",
-                    "url": "https://webmatte.com.br/",
-                    "name": "Webmatte Soluções Web",
-                    "inLanguage": "pt-BR",
-                    "publisher": { "@id": "https://webmatte.com.br/#organization" }
-                },
-                {
-                    "@type": "FAQPage",
-                    "@id": "https://webmatte.com.br/#faq",
-                    "mainEntity": [
-                        { "@type": "Question", "name": "Vocês fazem integração com a RNDS?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Desenvolvemos soluções integradas à Rede Nacional de Dados em Saúde, apoiando a interoperabilidade com o ecossistema de saúde digital do Brasil." } },
-                        { "@type": "Question", "name": "Trabalham com prontuários eletrônicos?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Desenvolvemos e integramos sistemas de prontuário eletrônico do paciente e do cidadão, considerando normas, padrões e necessidades operacionais." } },
-                        { "@type": "Question", "name": "Podem integrar equipamentos e sistemas hospitalares?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Integramos equipamentos médicos e laboratoriais a sistemas existentes para centralizar dados e tornar os processos mais eficientes." } },
-                        { "@type": "Question", "name": "Atendem clínicas e laboratórios?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Criamos soluções para clínicas, laboratórios, hospitais, universidades e instituições de pesquisa em saúde e biotecnologia." } }
-                    ]
-                }
-            ]
-        }
-    </script>
-    <link rel="icon" href="assets/favicon.ico" sizes="any">
-    <link rel="stylesheet" href="css/custom.css">
-    <script>
-        (() => {
-            document.documentElement.classList.add('js');
-            const storageKey = 'webmatte-theme-v1';
-            let theme = 'light';
-            try {
-                const saved = localStorage.getItem(storageKey);
-                theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-            } catch (_) {
-                theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-            }
-            document.documentElement.dataset.theme = theme;
-        })();
-    </script>
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "LocalBusiness"],
+      "@id": "https://webmatte.com.br/#organization",
+      "name": "Webmatte Soluções Web",
+      "url": "https://webmatte.com.br/",
+      "logo": "https://webmatte.com.br/assets/img/logo_transparent_background.png",
+      "image": "https://webmatte.com.br/assets/img/logo_transparent_background.png",
+      "description": "Tecnologia com propósito: software para saúde, aplicativos e jogos educativos.",
+      "email": "contato@webmatte.com.br",
+      "telephone": "+55-51-98575-5997",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Vinte e Cinco de Janeiro, 78",
+        "addressLocality": "Viamão",
+        "addressRegion": "RS",
+        "addressCountry": "BR"
+      },
+      "areaServed": "BR",
+      "sameAs": [
+        "https://studio.webmatte.com.br/",
+        "https://play.google.com/store/apps/dev?id=5375128912520051058"
+      ],
+      "department": [
+        { "@type": "Organization", "name": "Webmatte Healthtech", "url": "https://webmatte.com.br/healthtech/" },
+        { "@type": "Organization", "name": "Webmatte Apps", "url": "https://play.google.com/store/apps/dev?id=5375128912520051058" },
+        { "@type": "Organization", "name": "Webmatte Games Studio", "url": "https://studio.webmatte.com.br/" }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webmatte.com.br/#website",
+      "url": "https://webmatte.com.br/",
+      "name": "Webmatte Soluções Web",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://webmatte.com.br/#organization" }
+    }
+  ]
+}
+</script>
+
+<script>
+(() => {
+  const key = 'webmatte-theme-v1';
+  let theme;
+  try { theme = localStorage.getItem(key); } catch (_) {}
+  if (!theme) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = theme;
+  document.documentElement.classList.add('js');
+})();
+</script>
+
+<style>
+:root{
+  --bg:#f7f9fa; --bg-alt:#eef3f4; --surface:#ffffff; --text:#10222a; --muted:#53666e; --line:#dbe4e7;
+  --brand:#087f8c; --brand-ink:#05606a;
+  --health:#087f8c; --health-soft:#e1f3f4;
+  --apps:#2f5fe0; --apps-soft:#e6ecfd;
+  --games:#6d3ad6; --games-soft:#efe8fc; --gold:#f2b632;
+  --radius:20px; --shadow:0 1px 2px rgba(16,34,42,.05),0 12px 32px -12px rgba(16,34,42,.14);
+  --container:1180px;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#0b1417; --bg-alt:#0f1c20; --surface:#13242a; --text:#e8f1f3; --muted:#9db0b6; --line:#22373e;
+  --brand:#2bb3c0; --brand-ink:#5fd0db;
+  --health:#2bb3c0; --health-soft:#123338;
+  --apps:#6f93ff; --apps-soft:#18233f;
+  --games:#a77bff; --games-soft:#221a3a;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 14px 36px -14px rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0}
+p{margin:0}
+.container{width:min(100% - 40px,var(--container));margin-inline:auto}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.svg-sprite{display:none}
+.skip-link{position:absolute;left:-999px;top:8px;background:var(--brand);color:#fff;padding:10px 16px;border-radius:10px;z-index:100}
+.skip-link:focus{left:12px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+.site-header.is-scrolled{border-bottom-color:var(--line)}
+.site-header__inner{display:flex;align-items:center;gap:20px;height:72px}
+.brand img{height:38px;width:auto}
+[data-theme="dark"] .brand img{filter:brightness(0) invert(1)}
+.top-nav{display:flex;gap:4px;margin-left:auto}
+.top-nav a{text-decoration:none;font-size:.94rem;font-weight:500;color:var(--muted);padding:8px 12px;border-radius:10px}
+.top-nav a:hover{color:var(--text);background:var(--bg-alt)}
+.icon-button{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer}
+.icon-button:hover{border-color:var(--brand)}
+.theme-toggle .moon{display:none}
+[data-theme="dark"] .theme-toggle .sun{display:none}
+[data-theme="dark"] .theme-toggle .moon{display:inline}
+.menu-toggle{display:none}
+
+/* Buttons */
+.button{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.98rem;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .15s,background .2s,border-color .2s}
+.button:hover{transform:translateY(-1px)}
+.button--primary{background:var(--brand);color:#fff}
+[data-theme="dark"] .button--primary{color:#06272b}
+.button--primary:hover{background:var(--brand-ink)}
+.button--ghost{border-color:var(--line);background:var(--surface)}
+.button--ghost:hover{border-color:var(--brand)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
+.eyebrow::before{content:"";width:18px;height:2px;background:currentColor;border-radius:2px}
+
+/* Hero */
+.hero{position:relative;padding:72px 0 56px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto auto;width:720px;height:720px;background:radial-gradient(circle at center,color-mix(in srgb,var(--health) 18%,transparent),transparent 62%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:auto auto -40% -15%;width:640px;height:640px;background:radial-gradient(circle at center,color-mix(in srgb,var(--games) 12%,transparent),transparent 62%);pointer-events:none}
+.hero__inner{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);margin:18px 0 20px;font-weight:800}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--health),var(--apps) 55%,var(--games));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero__lead{font-size:1.15rem;color:var(--muted);max-width:56ch}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero__map{display:grid;gap:14px}
+.hero__chip{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);text-decoration:none;transition:transform .2s,border-color .2s}
+.hero__chip:hover{transform:translateX(6px)}
+.hero__chip:nth-child(2){margin-left:28px}
+.hero__chip:nth-child(3){margin-left:56px}
+.hero__chip .badge{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none}
+.hero__chip .badge .icon{width:24px;height:24px}
+.hero__chip strong{display:block;font-size:1.05rem}
+.hero__chip small{color:var(--muted);font-size:.88rem}
+.hero__chip .arrow{margin-left:auto;color:var(--muted)}
+.t-health{--c:var(--health);--cs:var(--health-soft)}
+.t-apps{--c:var(--apps);--cs:var(--apps-soft)}
+.t-games{--c:var(--games);--cs:var(--games-soft)}
+.badge{background:var(--cs);color:var(--c)}
+.hero__chip:hover{border-color:var(--c)}
+
+/* Sections */
+.section{padding:96px 0}
+.section--alt{background:var(--bg-alt)}
+.section-heading{max-width:720px;margin-bottom:48px}
+.section-heading h2{font-size:clamp(1.9rem,3.6vw,2.75rem);margin:14px 0 14px;font-weight:800}
+.section-heading p{color:var(--muted);font-size:1.08rem}
+
+/* Fronts */
+.fronts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.front{position:relative;display:flex;flex-direction:column;padding:30px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;transition:transform .25s,border-color .25s}
+.front::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
+.front:hover{transform:translateY(-4px);border-color:var(--c)}
+.front .badge{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;margin-bottom:22px}
+.front .badge .icon{width:28px;height:28px}
+.front__tag{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.front h3{font-size:1.55rem;margin:8px 0 12px}
+.front p{color:var(--muted)}
+.front ul{list-style:none;padding:0;margin:20px 0 28px;display:grid;gap:9px}
+.front li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem}
+.front li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c);margin-top:.6em;flex:none}
+.front__link{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--c);text-decoration:none}
+.front__link:hover .icon{transform:translateX(4px)}
+.front__link .icon{transition:transform .2s}
+.front__url{display:block;margin-top:6px;font-size:.8rem;color:var(--muted)}
+
+/* Healthtech band */
+.health-band{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;padding:48px;border-radius:28px;background:linear-gradient(135deg,#06545c,#087f8c 60%,#0d9aa8);color:#e9fbfc;position:relative;overflow:hidden}
+[data-theme="dark"] .health-band{background:linear-gradient(135deg,#073a40,#0a5f68 60%,#0d7783)}
+.health-band::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;border:1px solid rgba(255,255,255,.15);box-shadow:0 0 0 60px rgba(255,255,255,.04),0 0 0 120px rgba(255,255,255,.03)}
+.health-band .eyebrow{color:#9ff0f6}
+.health-band h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin:14px 0 14px;color:#fff}
+.health-band p{color:#c7eef1}
+.health-band .button{margin-top:28px;background:#fff;color:#065a62}
+.service-list{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.service-list div{padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.service-list strong{display:block;color:#fff;font-size:.98rem}
+.service-list small{color:#aee3e8;font-size:.84rem}
+
+/* Apps */
+.app-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.app-group{padding:26px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
+.app-group h3{font-size:1.1rem;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.app-group h3 .badge{width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
+.app-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.app-list a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:12px;text-decoration:none;font-weight:500;transition:background .2s}
+.app-list a:hover{background:var(--apps-soft)}
+.app-list a .icon{width:16px;height:16px;color:var(--muted)}
+.section-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:22px 26px;border-radius:var(--radius);border:1px dashed var(--line)}
+.section-cta p{color:var(--muted)}
+.play-btn{display:inline-flex;align-items:center;gap:12px;padding:10px 20px;border-radius:14px;background:#111;color:#fff;text-decoration:none}
+[data-theme="dark"] .play-btn{background:#fff;color:#111}
+.play-btn small{display:block;font-size:.66rem;letter-spacing:.08em;opacity:.8}
+.play-btn strong{display:block;font-size:1.05rem;line-height:1.1}
+.play-btn svg{width:22px;height:22px;fill:currentColor}
+
+/* Games */
+.games-wrap{border-radius:28px;padding:48px;background:#0b0613;color:#efe9ff;position:relative;overflow:hidden}
+.games-wrap::before{content:"";position:absolute;inset:-40% auto auto -10%;width:560px;height:560px;background:radial-gradient(circle,rgba(124,58,237,.35),transparent 60%)}
+.games-wrap::after{content:"";position:absolute;inset:auto -10% -50% auto;width:520px;height:520px;background:radial-gradient(circle,rgba(242,182,50,.18),transparent 60%)}
+.games-wrap > *{position:relative;z-index:1}
+.games-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
+.games-head .eyebrow{color:var(--gold)}
+.games-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-top:14px;color:#fff}
+.games-head h2 span{background:linear-gradient(90deg,#b98cff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.games-head p{color:#bfb3d9;max-width:46ch;margin-top:10px}
+.games-head .button{background:var(--gold);color:#1b1029}
+.game-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.game{display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);text-decoration:none;transition:transform .25s,border-color .25s}
+.game:hover{transform:translateY(-4px);border-color:rgba(242,182,50,.6)}
+.game__art{aspect-ratio:16/10;background:linear-gradient(135deg,#2a1650,#160b2b);overflow:hidden}
+.game__art img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.game:hover .game__art img{transform:scale(1.05)}
+.game__body{padding:18px 20px 22px}
+.game__body small{font-size:.72rem;letter-spacing:.12em;color:var(--gold);font-weight:700}
+.game__body h3{font-size:1.15rem;margin:6px 0 6px;color:#fff}
+.game__body p{font-size:.9rem;color:#bfb3d9}
+
+/* Tools */
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.tool{display:flex;align-items:center;gap:18px;padding:22px 24px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);text-decoration:none;transition:border-color .2s}
+.tool:hover{border-color:var(--brand)}
+.tool .badge{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--health-soft);color:var(--brand)}
+.tool strong{display:block}
+.tool small{color:var(--muted)}
+.tool > .icon{margin-left:auto;color:var(--muted)}
+
+/* About */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about__copy p{color:var(--muted);font-size:1.06rem;margin-top:16px}
+.pillars{display:grid;gap:14px}
+.pillar{display:flex;gap:18px;padding:22px;border-radius:18px;background:var(--surface);border:1px solid var(--line)}
+.pillar span{font-weight:800;color:var(--brand);font-size:.9rem;padding-top:2px}
+.pillar strong{display:block;font-size:1.05rem;margin-bottom:4px}
+.pillar small{color:var(--muted);font-size:.95rem}
+.principles{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.principles li{list-style:none;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.9rem;font-weight:500}
+.principles{padding:0}
+.principles .icon{width:16px;height:16px;color:var(--brand)}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
+.contact-card{padding:34px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
+.contact-card h3{font-size:1.45rem;margin-bottom:10px}
+.contact-card p{color:var(--muted)}
+.contact-card address{font-style:normal;display:grid;gap:10px;margin-top:26px}
+.contact-card address a{display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:12px;text-decoration:none;border:1px solid var(--line)}
+.contact-card address a:hover{border-color:var(--brand)}
+.contact-card address .icon{color:var(--brand)}
+.form-card{padding:34px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-grid label{display:grid;gap:6px;font-size:.88rem;font-weight:600}
+.form-grid .full{grid-column:1/-1}
+.form-grid input,.form-grid select,.form-grid textarea{font:inherit;font-weight:400;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%}
+.form-grid textarea{resize:vertical;min-height:130px}
+.form-grid input:focus,.form-grid select:focus,.form-grid textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px color-mix(in srgb,var(--brand) 18%,transparent)}
+.form-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:20px}
+.form-footer p{font-size:.82rem;color:var(--muted);max-width:40ch}
+.form-honeypot{position:absolute;left:-9999px}
+.form-message{margin-bottom:16px;padding:12px 16px;border-radius:12px;font-size:.94rem}
+.form-message.ok{background:var(--health-soft);color:var(--brand-ink)}
+.form-message.err{background:#fde8e8;color:#9b1c1c}
+[data-theme="dark"] .form-message.err{background:#3a1717;color:#ffb4b4}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--line);padding:56px 0 28px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.footer-grid p{color:var(--muted);font-size:.94rem;margin-top:14px;max-width:34ch}
+.footer-grid strong{display:block;margin-bottom:12px;font-size:.9rem}
+.footer-grid nav a{display:block;text-decoration:none;color:var(--muted);font-size:.93rem;padding:3px 0}
+.footer-grid nav a:hover{color:var(--brand)}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+
+.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:40;display:inline-flex;align-items:center;gap:8px;padding:13px 18px;border-radius:999px;background:#1fae53;color:#fff;text-decoration:none;font-weight:600;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
+.whatsapp-float .icon{width:22px;height:22px}
+
+/* Reveal */
+.js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js [data-reveal].is-visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js [data-reveal]{opacity:1;transform:none}}
+
+/* Responsive */
+@media (max-width:980px){
+  .hero__inner,.health-band,.about,.contact{grid-template-columns:1fr}
+  .fronts,.app-groups,.game-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero__chip:nth-child(n){margin-left:0}
+}
+@media (max-width:780px){
+  .top-nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;padding:12px 20px 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+  .top-nav.is-open{display:flex}
+  .top-nav a{padding:12px}
+  .menu-toggle{display:inline-grid}
+  .theme-toggle{margin-left:auto}
+  .fronts,.app-groups,.game-grid,.tools,.service-list,.form-grid{grid-template-columns:1fr}
+  .section{padding:72px 0}
+  .health-band,.games-wrap{padding:30px 22px}
+  .whatsapp-float span{display:none}
+}
+</style>
 </head>
-<body id="inicio">
+<body>
 <svg class="svg-sprite" aria-hidden="true">
-    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14"/></symbol>
-    <symbol id="icon-mobile" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 5h4M11.5 18.5h1"/></symbol>
-    <symbol id="icon-desktop" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8M12 16.5V21"/></symbol>
-    <symbol id="icon-health" viewBox="0 0 24 24"><path d="M7 3h10v5h4v10H3V8h4V3Z"/><path d="M9 12h6M12 9v6"/></symbol>
-    <symbol id="icon-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1.1l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1M14 11a5 5 0 0 0-7.1-.1l-2 2A5 5 0 0 0 12 20l1.1-1.1"/></symbol>
-    <symbol id="icon-dna" viewBox="0 0 24 24"><path d="M5 3c8 5 6 13 14 18M19 3C11 8 13 16 5 21M8 6h8M7 18h10M9 10h6M9 14h6"/></symbol>
-    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></symbol>
-    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="M12 2.8 20 6v5.7c0 4.7-3.2 8-8 9.5-4.8-1.5-8-4.8-8-9.5V6l8-3.2Z"/><path d="m8.7 12 2.1 2.1 4.7-4.7"/></symbol>
-    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
-    <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
-    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 1 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
-    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="m15 9 6-6M17 3h4v4"/></symbol>
-    <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></symbol>
-    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5 8.5 8.5 0 1 0 20.5 15.2Z"/></symbol>
-    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M7.2 3.5 4.4 5.1c-.8.5-1.2 1.4-.9 2.3 2 6.5 6.6 11.1 13.1 13.1.9.3 1.9-.1 2.3-.9l1.6-2.8-4.2-2-1.4 2a14.4 14.4 0 0 1-7.7-7.7l2-1.4-2-4.2Z"/></symbol>
-    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
-    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-    <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.5L3 21l1.6-4.7A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="M8.2 7.4c.3-.3.6-.3.8.2l1 2c.2.4.1.6-.2.9l-.6.6c.7 1.5 1.9 2.7 3.4 3.4l.7-.8c.3-.3.5-.4.9-.2l1.9.9c.5.2.5.6.3.9-.5.9-1.4 1.5-2.5 1.4-3.5-.3-6.5-3-7.1-6.5-.2-1.1.5-2.2 1.4-2.8Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-health" viewBox="0 0 24 24"><path d="M7 3h10v5h4v10H3V8h4V3Z"/><path d="M9 12h6M12 9v6"/></symbol>
+  <symbol id="i-mobile" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 5h4M11.5 18.5h1"/></symbol>
+  <symbol id="i-game" viewBox="0 0 24 24"><path d="M6 8h12a4 4 0 0 1 4 4v2.5a3.5 3.5 0 0 1-6.3 2.1L14.5 15h-5l-1.2 1.6A3.5 3.5 0 0 1 2 14.5V12a4 4 0 0 1 4-4Z"/><path d="M7 11v3M5.5 12.5h3M16 11.5h.01M18 13.5h.01"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 1 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-hands" viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 10V4.5a1.5 1.5 0 0 1 3 0V11M14 10.5V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-.5a6 6 0 0 1-5-2.7L3 15.5a1.6 1.6 0 0 1 2.6-1.9L8 16"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7.2 3.5 4.4 5.1c-.8.5-1.2 1.4-.9 2.3 2 6.5 6.6 11.1 13.1 13.1.9.3 1.9-.1 2.3-.9l1.6-2.8-4.2-2-1.4 2a14.4 14.4 0 0 1-7.7-7.7l2-1.4-2-4.2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.5L3 21l1.6-4.7A8.5 8.5 0 1 1 20.5 11.8Z"/><path d="M8.2 7.4c.3-.3.6-.3.8.2l1 2c.2.4.1.6-.2.9l-.6.6c.7 1.5 1.9 2.7 3.4 3.4l.7-.8c.3-.3.5-.4.9-.2l1.9.9c.5.2.5.6.3.9-.5.9-1.4 1.5-2.5 1.4-3.5-.3-6.5-3-7.1-6.5-.2-1.1.5-2.2 1.4-2.8Z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5 8.5 8.5 0 1 0 20.5 15.2Z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.8 20 6v5.7c0 4.7-3.2 8-8 9.5-4.8-1.5-8-4.8-8-9.5V6l8-3.2Z"/><path d="m8.7 12 2.1 2.1 4.7-4.7"/></symbol>
+  <symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5c2.3.7 4.6 1 7 1s4.7-.3 7-1M12 9.5V14m0 0-3 6.5M12 14l3 6.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
 </svg>
 
-<a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="site-header">
-    <div class="site-header__inner">
-        <a class="global-brand" href="#inicio" aria-label="Webmatte Soluções Web — início">
-            <img class="global-brand__logo" src="assets/img/logo_transparent_background.png" alt="Webmatte Soluções Web">
-        </a>
-
-        <nav class="top-nav" aria-label="Navegação principal">
-            <a href="#services">Serviços</a>
-            <a href="#about">Quem somos</a>
-            <a href="#diferenciais">Diferenciais</a>
-            <a href="#faq">FAQ</a>
-            <a href="#contact">Contato</a>
-        </nav>
-
-        <a class="header-cta" href="#contact">Iniciar projeto</a>
-        <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema claro e escuro" aria-pressed="false">
-            <span class="theme-icon theme-icon--sun"><svg class="icon"><use href="#icon-sun"/></svg></span>
-            <span class="theme-icon theme-icon--moon"><svg class="icon"><use href="#icon-moon"/></svg></span>
-        </button>
-        <button class="icon-button menu-toggle" type="button" aria-label="Abrir menu" aria-controls="mobile-navigation" aria-expanded="false">
-            <svg class="icon"><use href="#icon-menu"/></svg>
-        </button>
-    </div>
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="Webmatte Soluções Web — início">
+      <img src="/assets/img/logo_transparent_background.png" alt="Webmatte Soluções Web">
+    </a>
+    <nav class="top-nav" id="top-nav" aria-label="Navegação principal">
+      <a href="#frentes">Frentes</a>
+      <a href="#healthtech">Healthtech</a>
+      <a href="#apps">Apps</a>
+      <a href="#games">Games</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="icon-button theme-toggle" type="button" aria-label="Alternar tema claro e escuro">
+      <svg class="icon sun"><use href="#i-sun"/></svg><svg class="icon moon"><use href="#i-moon"/></svg>
+    </button>
+    <button class="icon-button menu-toggle" type="button" aria-label="Abrir menu" aria-controls="top-nav" aria-expanded="false">
+      <svg class="icon"><use href="#i-menu"/></svg>
+    </button>
+  </div>
 </header>
 
-<div class="mobile-drawer" id="mobile-navigation" aria-hidden="true">
-    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Menu principal">
-        <div class="mobile-drawer__header">
-            <a class="global-brand" href="#inicio" aria-label="Webmatte Soluções Web — início">
-                <img class="global-brand__logo" src="assets/img/logo_transparent_background.png" alt="Webmatte Soluções Web">
-            </a>
-            <button class="icon-button menu-close" type="button" aria-label="Fechar menu"><svg class="icon"><use href="#icon-close"/></svg></button>
+<main id="conteudo">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__inner">
+      <div data-reveal>
+        <span class="eyebrow">Webmatte Soluções Web</span>
+        <h1 id="hero-title">Tecnologia com propósito, em <em>três frentes</em>.</h1>
+        <p class="hero__lead">Software para saúde, aplicativos para o dia a dia e jogos que ensinam. Cada frente tem identidade própria — e todas compartilham o mesmo cuidado com pessoas, dados e acessibilidade.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#frentes">Conheça as frentes <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="button button--ghost" href="#contato">Fale com a Webmatte</a>
         </div>
-        <nav aria-label="Navegação mobile">
-            <a href="#services"><span>01</span>Serviços</a>
-            <a href="#about"><span>02</span>Quem somos</a>
-            <a href="#diferenciais"><span>03</span>Diferenciais</a>
-            <a href="#faq"><span>04</span>Perguntas frequentes</a>
-            <a href="#contact"><span>05</span>Contato</a>
-        </nav>
-        <a class="button button--primary mobile-drawer__cta" href="#contact">Conte seu projeto <svg class="icon"><use href="#icon-arrow-right"/></svg></a>
+      </div>
+
+      <nav class="hero__map" aria-label="Atalhos para as frentes" data-reveal>
+        <a class="hero__chip t-health" href="/healthtech/">
+          <span class="badge"><svg class="icon"><use href="#i-health"/></svg></span>
+          <span><strong>Healthtech</strong><small>Software, RNDS e bioinformática</small></span>
+          <svg class="icon arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="hero__chip t-apps" href="#apps">
+          <span class="badge"><svg class="icon"><use href="#i-mobile"/></svg></span>
+          <span><strong>Apps</strong><small>10 aplicativos na Google Play</small></span>
+          <svg class="icon arrow"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="hero__chip t-games" href="https://studio.webmatte.com.br/">
+          <span class="badge"><svg class="icon"><use href="#i-game"/></svg></span>
+          <span><strong>Games Studio</strong><small>Jogos educativos e inclusivos</small></span>
+          <svg class="icon arrow"><use href="#i-external"/></svg>
+        </a>
+      </nav>
     </div>
-    <button class="mobile-drawer__backdrop" type="button" aria-label="Fechar menu"></button>
-</div>
+  </section>
 
-<main id="conteudo-principal">
-    <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__mesh" aria-hidden="true"></div>
-        <div class="container hero__inner">
-            <div class="hero__copy" data-reveal>
-                <span class="eyebrow"><i></i>Tecnologia para saúde</span>
-                <h1 id="hero-title">Software que conecta <em>saúde</em>, dados e pessoas.</h1>
-                <p>Produtos digitais e integrações sob medida para instituições de saúde, laboratórios, universidades e empresas de biotecnologia.</p>
-                <div class="hero__actions">
-                    <a class="button button--primary" href="#contact">Converse sobre seu projeto <svg class="icon"><use href="#icon-arrow-right"/></svg></a>
-                    <a class="button button--ghost" href="#services">Conheça os serviços</a>
-                </div>
-                <div class="hero__trust">
-                    <span><svg class="icon"><use href="#icon-shield"/></svg></span>
-                    <p><strong>Engenharia com contexto</strong>Interoperabilidade, privacidade e experiência do usuário desde o início.</p>
-                </div>
-            </div>
+  <!-- FRENTES -->
+  <section class="section section--alt" id="frentes" aria-labelledby="frentes-title">
+    <div class="container">
+      <div class="section-heading" data-reveal>
+        <span class="eyebrow">Nossas frentes</span>
+        <h2 id="frentes-title">Uma empresa. Três formas de gerar impacto.</h2>
+        <p>Projetos sob medida para instituições, produtos próprios para o público e jogos que transformam diversão em aprendizado.</p>
+      </div>
 
-            <div class="hero__visual" aria-label="Ecossistema de soluções Webmatte" data-reveal>
-                <div class="orbit orbit--one"></div>
-                <div class="orbit orbit--two"></div>
-                <div class="visual-card visual-card--product"><span>01</span><strong>Produtos digitais</strong><small>Web · Mobile · Desktop</small></div>
-                <div class="visual-card visual-card--integration"><span>02</span><strong>Interoperabilidade</strong><small>RNDS · APIs · Sistemas</small></div>
-                <div class="visual-card visual-card--data"><span>03</span><strong>Dados em saúde</strong><small>Pesquisa · Bioinformática</small></div>
-                <div class="visual-core">
-                    <span class="brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                    <strong>Webmatte</strong>
-                    <small>Soluções Web</small>
-                </div>
-                <span class="visual-dot visual-dot--a"></span>
-                <span class="visual-dot visual-dot--b"></span>
-                <span class="visual-dot visual-dot--c"></span>
-            </div>
+      <div class="fronts">
+        <article class="front t-health" data-reveal>
+          <span class="badge"><svg class="icon"><use href="#i-health"/></svg></span>
+          <span class="front__tag">Para instituições</span>
+          <h3>Webmatte Healthtech</h3>
+          <p>Software, interoperabilidade e dados para saúde e biotecnologia.</p>
+          <ul>
+            <li>Sistemas para saúde, prontuários PEP e PEC</li>
+            <li>Integração RNDS, SUS Digital e HL7 FHIR</li>
+            <li>Bioinformática e pipelines de pesquisa</li>
+            <li>Web, mobile, desktop e consultoria em TI</li>
+          </ul>
+          <a class="front__link" href="/healthtech/">Acessar Healthtech <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <span class="front__url">webmatte.com.br/healthtech</span>
+        </article>
+
+        <article class="front t-apps" data-reveal>
+          <span class="badge"><svg class="icon"><use href="#i-mobile"/></svg></span>
+          <span class="front__tag">Para o dia a dia</span>
+          <h3>Webmatte Apps</h3>
+          <p>Aplicativos Android simples e úteis para cuidar da saúde, aprender e se organizar.</p>
+          <ul>
+            <li>Saúde e bem-estar</li>
+            <li>Educação, idiomas e LIBRAS</li>
+            <li>Produtividade e rotina</li>
+            <li>Disponíveis na Google Play</li>
+          </ul>
+          <a class="front__link" href="#apps">Ver aplicativos <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <span class="front__url">Google Play · Webmatte</span>
+        </article>
+
+        <article class="front t-games" data-reveal>
+          <span class="badge"><svg class="icon"><use href="#i-game"/></svg></span>
+          <span class="front__tag">Para jogar e aprender</span>
+          <h3>Webmatte Games Studio</h3>
+          <p>Criamos mundos. Inspiramos pessoas. Jogos que unem diversão, educação e inclusão.</p>
+          <ul>
+            <li>Aventuras e desafios educativos</li>
+            <li>Aprendizado de LIBRAS e geografia</li>
+            <li>Acessibilidade como princípio</li>
+            <li>Gratuitos na Google Play</li>
+          </ul>
+          <a class="front__link" href="https://studio.webmatte.com.br/">Visitar o Studio <svg class="icon"><use href="#i-external"/></svg></a>
+          <span class="front__url">studio.webmatte.com.br</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HEALTHTECH -->
+  <section class="section" id="healthtech" aria-labelledby="health-title">
+    <div class="container">
+      <div class="health-band" data-reveal>
+        <div>
+          <span class="eyebrow">Healthtech</span>
+          <h2 id="health-title">Software que conecta saúde, dados e pessoas.</h2>
+          <p>Produtos digitais e integrações sob medida para clínicas, laboratórios, hospitais, universidades e empresas de biotecnologia — com interoperabilidade e LGPD desde o início.</p>
+          <a class="button" href="/healthtech/">Conhecer a Webmatte Healthtech <svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
-
-        <div class="container stats-bar" aria-label="Áreas de atuação">
-            <div><strong>7</strong><span>Serviços especializados</span></div>
-            <div><strong>RNDS</strong><span>Integração em saúde</span></div>
-            <div><strong>LGPD</strong><span>Privacidade por padrão</span></div>
-            <div><strong>360°</strong><span>Da estratégia à entrega</span></div>
+        <div class="service-list">
+          <div><strong>Sistemas para Saúde</strong><small>PEP · PEC · Gestão clínica</small></div>
+          <div><strong>RNDS e SUS Digital</strong><small>FHIR · Interoperabilidade</small></div>
+          <div><strong>Bioinformática</strong><small>Pipelines · Genômica</small></div>
+          <div><strong>Integração de equipamentos</strong><small>Laboratórios · Hospitais</small></div>
+          <div><strong>Web, Mobile e Desktop</strong><small>Portais · Apps · Automação</small></div>
+          <div><strong>Consultoria em TI</strong><small>Estratégia · Arquitetura</small></div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <section class="section section--tinted" id="services" aria-labelledby="services-title">
-        <div class="container">
-            <div class="section-heading section-heading--split" data-reveal>
-                <div><span class="eyebrow">O que fazemos</span><h2 id="services-title">Tecnologia aplicada a desafios reais.</h2></div>
-                <p>Unimos engenharia de software, domínio em saúde e visão de produto para criar soluções confiáveis, claras e prontas para evoluir.</p>
+  <!-- APPS -->
+  <section class="section section--alt" id="apps" aria-labelledby="apps-title">
+    <div class="container">
+      <div class="section-heading" data-reveal>
+        <span class="eyebrow" style="color:var(--apps)">Apps</span>
+        <h2 id="apps-title">Aplicativos que cabem na rotina.</h2>
+        <p>Ferramentas práticas para acompanhar a saúde, aprender algo novo e organizar o dia — todas publicadas pela Webmatte na Google Play.</p>
+      </div>
+
+      <div class="app-groups">
+        <div class="app-group t-apps" data-reveal>
+          <h3><span class="badge"><svg class="icon"><use href="#i-heart"/></svg></span>Saúde e bem-estar</h3>
+          <ul class="app-list">
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.minhajornadaglp1" target="_blank" rel="noopener">Minha Jornada GLP-1 <svg class="icon"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.calendariomenstrual" target="_blank" rel="noopener">Calendário Menstrual <svg class="icon"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.registrosono" target="_blank" rel="noopener">Registro de Sono <svg class="icon"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.respiracaoguiada" target="_blank" rel="noopener">Respiração Guiada <svg class="icon"><use href="#i-external"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="app-group t-apps" data-reveal>
+          <h3><span class="badge"><svg class="icon"><use href="#i-book"/></svg></span>Educação e idiomas</h3>
+          <ul class="app-list">
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.andersonmatte.librasparatodos" target="_blank" rel="noopener">Libras Para Todos <svg class="icon"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.italianopertutti" target="_blank" rel="noopener">Italiano Per Tutti <svg class="icon"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.jogodasbandeiras" target="_blank" rel="noopener">Jogo das Bandeiras <svg class="icon"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.ajornadadegonzo" target="_blank" rel="noopener">A Jornada de Gonzo <svg class="icon"><use href="#i-external"/></svg></a></li>
+          </ul>
+        </div>
+        <div class="app-group t-apps" data-reveal>
+          <h3><span class="badge"><svg class="icon"><use href="#i-check"/></svg></span>Produtividade e rotina</h3>
+          <ul class="app-list">
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.alertainteligente" target="_blank" rel="noopener">Alerta Inteligente <svg class="icon"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.registropresenca" target="_blank" rel="noopener">Registro de Presença <svg class="icon"><use href="#i-external"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-cta" data-reveal>
+        <p>Veja todos os aplicativos, avaliações e novidades na página de desenvolvedor.</p>
+        <a class="play-btn" href="https://play.google.com/store/apps/dev?id=5375128912520051058" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l10.6-9.2a.8.8 0 0 0 0-1.2L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
+          <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAMES -->
+  <section class="section" id="games" aria-labelledby="games-title">
+    <div class="container">
+      <div class="games-wrap" data-reveal>
+        <div class="games-head">
+          <div>
+            <span class="eyebrow">Webmatte Games Studio</span>
+            <h2 id="games-title">Criamos mundos. <span>Inspiramos pessoas.</span></h2>
+            <p>Jogos que unem diversão, criatividade e aprendizado — com a LIBRAS e a inclusão no centro da experiência.</p>
+          </div>
+          <a class="button" href="https://studio.webmatte.com.br/">Visitar o Studio <svg class="icon"><use href="#i-external"/></svg></a>
+        </div>
+        <div class="game-grid">
+          <a class="game" href="https://studio.webmatte.com.br/?jogo=a-jornada-de-gonzo">
+            <div class="game__art"><img src="https://studio.webmatte.com.br/assets/img/gonzo.png" alt="Arte de A Jornada de Gonzo" loading="lazy"></div>
+            <div class="game__body"><small>AVENTURA • LIBRAS</small><h3>A Jornada de Gonzo</h3><p>Uma aventura por fases pelo mundo da LIBRAS.</p></div>
+          </a>
+          <a class="game" href="https://studio.webmatte.com.br/?jogo=soletrando-libras">
+            <div class="game__art"><img src="https://studio.webmatte.com.br/assets/img/soletrando.png" alt="Arte de Soletrando LIBRAS" loading="lazy"></div>
+            <div class="game__body"><small>EDUCATIVO • PALAVRAS</small><h3>Soletrando LIBRAS</h3><p>Forme palavras com o alfabeto manual e conquiste estrelas.</p></div>
+          </a>
+          <a class="game" href="https://studio.webmatte.com.br/?jogo=jogo-das-bandeiras">
+            <div class="game__art"><img src="https://studio.webmatte.com.br/assets/img/bandeiras.png" alt="Arte de Jogo das Bandeiras" loading="lazy"></div>
+            <div class="game__body"><small>EDUCATIVO • GEOGRAFIA</small><h3>Jogo das Bandeiras</h3><p>Descubra países e aprenda geografia jogando.</p></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FERRAMENTAS -->
+  <section class="section section--alt" id="ferramentas" aria-labelledby="tools-title" style="padding-block:72px">
+    <div class="container">
+      <div class="section-heading" data-reveal style="margin-bottom:32px">
+        <span class="eyebrow">Ferramentas gratuitas</span>
+        <h2 id="tools-title" style="font-size:clamp(1.6rem,3vw,2.1rem)">Também na Web.</h2>
+      </div>
+      <div class="tools">
+        <a class="tool" href="/aprender-libras/" data-reveal>
+          <span class="badge"><svg class="icon"><use href="#i-hands"/></svg></span>
+          <span><strong>Aprender LIBRAS</strong><small>Conheça os apps e recursos para aprender LIBRAS</small></span>
+          <svg class="icon"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="tool" href="/consulta-cep/" data-reveal>
+          <span class="badge"><svg class="icon"><use href="#i-search"/></svg></span>
+          <span><strong>Consulta CEP</strong><small>Busque endereços pelo CEP de forma rápida</small></span>
+          <svg class="icon"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre" aria-labelledby="sobre-title">
+    <div class="container about">
+      <div class="about__copy" data-reveal>
+        <span class="eyebrow">Quem somos</span>
+        <h2 id="sobre-title" style="font-size:clamp(1.9rem,3.6vw,2.75rem);margin-top:14px;font-weight:800">Especialização técnica com propósito humano.</h2>
+        <p>A Webmatte Soluções Web nasceu em Viamão, no Rio Grande do Sul, desenvolvendo software com foco em pessoas. Hoje atua em três frentes complementares: projetos de tecnologia para saúde e biotecnologia, aplicativos próprios para o público e um estúdio de jogos educativos.</p>
+        <p>O que une tudo é a mesma forma de trabalhar: entender o contexto antes de escolher a tecnologia, tratar dados com responsabilidade e projetar para que todos possam usar.</p>
+        <ul class="principles">
+          <li><svg class="icon"><use href="#i-shield"/></svg>Privacidade e LGPD</li>
+          <li><svg class="icon"><use href="#i-access"/></svg>Acessibilidade e LIBRAS</li>
+          <li><svg class="icon"><use href="#i-spark"/></svg>Inovação com propósito</li>
+        </ul>
+      </div>
+      <ol class="pillars" style="list-style:none;margin:0;padding:0">
+        <li class="pillar" data-reveal><span>01</span><div><strong>Missão</strong><small>Criar tecnologia de excelência que melhore o cuidado, o aprendizado e o dia a dia das pessoas.</small></div></li>
+        <li class="pillar" data-reveal><span>02</span><div><strong>Visão</strong><small>Ser referência nacional em software para saúde, educação e inclusão digital.</small></div></li>
+        <li class="pillar" data-reveal><span>03</span><div><strong>Valores</strong><small>Ética, qualidade, inovação, colaboração, transparência e acessibilidade.</small></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section section--alt" id="contato" aria-labelledby="contato-title">
+    <div class="container">
+      <div class="section-heading" data-reveal>
+        <span class="eyebrow">Contato</span>
+        <h2 id="contato-title">Vamos conversar?</h2>
+        <p>Projeto em saúde, sugestão para um app, parceria com o Studio ou só uma dúvida — escolha o assunto e direcionamos sua mensagem.</p>
+      </div>
+      <div class="contact">
+        <aside class="contact-card" data-reveal>
+          <h3>Webmatte Soluções Web</h3>
+          <p>Viamão — RS, com atendimento em todo o Brasil.</p>
+          <address>
+            <a href="https://maps.google.com/?q=Rua+Vinte+e+Cinco+de+Janeiro+78+Viamao+RS" target="_blank" rel="noopener"><svg class="icon"><use href="#i-pin"/></svg><span>Rua Vinte e Cinco de Janeiro, 78 · Viamão — RS</span></a>
+            <a href="tel:+5551985755997"><svg class="icon"><use href="#i-phone"/></svg><span>(51) 98575-5997</span></a>
+            <a href="mailto:contato@webmatte.com.br"><svg class="icon"><use href="#i-mail"/></svg><span>contato@webmatte.com.br</span></a>
+            <a href="https://wa.me/5551985755997" target="_blank" rel="noopener"><svg class="icon"><use href="#i-whatsapp"/></svg><span>Conversar pelo WhatsApp</span></a>
+          </address>
+        </aside>
+
+        <div class="form-card" data-reveal>
+          <div id="formMessage" class="form-message" role="status" aria-live="polite" hidden></div>
+          <form id="contactForm" action="https://api.web3forms.com/submit" method="post">
+            <input type="hidden" name="access_key" value="08339c73-f40f-46b6-8fa4-a8a920bb41d5">
+            <input type="hidden" name="subject" id="formSubject" value="Contato — Webmatte Soluções Web">
+            <input type="hidden" name="from_name" value="Site Webmatte">
+            <input class="form-honeypot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form-grid">
+              <label><span>Nome</span><input name="name" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required></label>
+              <label><span>E-mail</span><input name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required></label>
+              <label><span>Telefone</span><input name="phone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000"></label>
+              <label><span>Assunto</span>
+                <select name="area" id="formArea" required>
+                  <option value="Healthtech">Healthtech — projeto em saúde</option>
+                  <option value="Apps">Apps — dúvida ou sugestão</option>
+                  <option value="Games Studio">Games Studio</option>
+                  <option value="Outro" selected>Outro assunto</option>
+                </select>
+              </label>
+              <label class="full"><span>Mensagem</span><textarea name="message" rows="5" placeholder="Conte um pouco sobre o que você precisa." required></textarea></label>
             </div>
-
-            <div class="service-grid">
-                <article class="service-card" data-service="web" data-reveal>
-                    <div class="service-card__top"><span>01</span><i></i></div>
-                    <div class="service-card__icon"><svg class="icon"><use href="#icon-code"/></svg></div>
-                    <h3>Desenvolvimento Web</h3>
-                    <p>Sites, portais e aplicações responsivas para saúde, laboratórios e instituições biomédicas.</p>
-                    <div class="service-card__meta">Portais · Sistemas · APIs</div>
-                </article>
-                <article class="service-card" data-service="mobile" data-reveal>
-                    <div class="service-card__top"><span>02</span><i></i></div>
-                    <div class="service-card__icon"><svg class="icon"><use href="#icon-mobile"/></svg></div>
-                    <h3>Desenvolvimento Mobile</h3>
-                    <p>Aplicativos iOS e Android para cuidado, pesquisa, educação biomédica e coleta de dados.</p>
-                    <div class="service-card__meta">iOS · Android · Multiplataforma</div>
-                </article>
-                <article class="service-card" data-service="desktop" data-reveal>
-                    <div class="service-card__top"><span>03</span><i></i></div>
-                    <div class="service-card__icon"><svg class="icon"><use href="#icon-desktop"/></svg></div>
-                    <h3>Desenvolvimento Desktop</h3>
-                    <p>Software personalizado para laboratórios, clínicas, equipamentos e fluxos especializados.</p>
-                    <div class="service-card__meta">Operação · Automação · Dados</div>
-                </article>
-                <article class="service-card" data-service="health" data-reveal>
-                    <div class="service-card__top"><span>04</span><i></i></div>
-                    <div class="service-card__icon"><svg class="icon"><use href="#icon-health"/></svg></div>
-                    <h3>Sistemas para Saúde</h3>
-                    <p>Prontuários, gestão clínica e integração com sistemas hospitalares e laboratoriais.</p>
-                    <div class="service-card__meta">PEP · PEC · Gestão clínica</div>
-                </article>
-                <article class="service-card" data-service="integration" data-reveal>
-                    <div class="service-card__top"><span>05</span><i></i></div>
-                    <div class="service-card__icon"><svg class="icon"><use href="#icon-link"/></svg></div>
-                    <h3>Integração RNDS e SUS Digital</h3>
-                    <p>Interoperabilidade com a Rede Nacional de Dados em Saúde e o ecossistema do SUS Digital.</p>
-                    <div class="service-card__meta">RNDS · FHIR · Interoperabilidade</div>
-                </article>
-                <article class="service-card" data-service="science" data-reveal>
-                    <div class="service-card__top"><span>06</span><i></i></div>
-                    <div class="service-card__icon"><svg class="icon"><use href="#icon-dna"/></svg></div>
-                    <h3>Bioinformática e Biotecnologia</h3>
-                    <p>Pipelines de análise, gestão de dados genômicos e soluções para ciências da vida.</p>
-                    <div class="service-card__meta">Pipelines · Genômica · Pesquisa</div>
-                </article>
-                <article class="service-card service-card--last" data-service="consulting" data-reveal>
-                    <div class="service-card__top"><span>07</span><i></i></div>
-                    <div class="service-card__icon"><svg class="icon"><use href="#icon-search"/></svg></div>
-                    <h3>Consultoria em TI</h3>
-                    <p>Planejamento, decisões tecnológicas e acompanhamento para projetos sustentáveis e competitivos.</p>
-                    <div class="service-card__meta">Estratégia · Arquitetura · Evolução</div>
-                </article>
+            <div class="form-footer">
+              <p>Ao enviar, você autoriza o uso dos dados informados para o retorno desta solicitação.</p>
+              <button class="button button--primary" id="submitButton" type="submit">Enviar mensagem <svg class="icon"><use href="#i-arrow"/></svg></button>
             </div>
+          </form>
         </div>
-    </section>
-
-    <section class="section container" id="about" aria-labelledby="about-title">
-        <div class="section-heading section-heading--split" data-reveal>
-            <div><span class="eyebrow">Quem somos</span><h2 id="about-title">Especialização técnica com propósito humano.</h2></div>
-            <p>A Webmatte desenvolve software com foco em Informática em Saúde, Bioinformática e Biotecnologia, conectando conhecimento de domínio a boas práticas de engenharia.</p>
-        </div>
-
-        <div class="about-panel" data-reveal>
-            <div class="about-panel__copy">
-                <span class="section-kicker">Nosso ponto de vista</span>
-                <h3>Soluções melhores começam pela compreensão do contexto.</h3>
-                <p>Antes de escolher tecnologias, entendemos pessoas, processos, dados e restrições. Essa visão orienta produtos mais simples de usar, seguros para operar e preparados para crescer.</p>
-                <a class="text-link" href="#contact">Fale com a Webmatte <svg class="icon"><use href="#icon-arrow-right"/></svg></a>
-            </div>
-            <div class="about-panel__diagram" aria-hidden="true">
-                <div class="about-ring about-ring--one"></div>
-                <div class="about-ring about-ring--two"></div>
-                <div class="about-core"><svg class="icon"><use href="#icon-heart"/></svg><strong>Pessoas</strong></div>
-                <span class="about-node about-node--tech">Tecnologia</span>
-                <span class="about-node about-node--data">Dados</span>
-                <span class="about-node about-node--care">Cuidado</span>
-            </div>
-        </div>
-
-        <ol class="path-steps" aria-label="Missão, visão e valores">
-            <li data-reveal><span>01</span><div><svg class="icon"><use href="#icon-target"/></svg><strong>Missão</strong><small>Criar tecnologia de excelência para saúde e ciências da vida.</small></div></li>
-            <li data-reveal><span>02</span><div><svg class="icon"><use href="#icon-eye"/></svg><strong>Visão</strong><small>Ser referência nacional em software para saúde e biotecnologia.</small></div></li>
-            <li data-reveal><span>03</span><div><svg class="icon"><use href="#icon-heart"/></svg><strong>Valores</strong><small>Ética, qualidade, inovação, colaboração e transparência.</small></div></li>
-        </ol>
-    </section>
-
-    <section class="section section--tinted" id="diferenciais" aria-labelledby="diferenciais-title">
-        <div class="container">
-            <div class="section-heading" data-reveal>
-                <span class="eyebrow">Diferenciais</span>
-                <h2 id="diferenciais-title">Base sólida para ambientes críticos.</h2>
-                <p>Decisões técnicas alinhadas à segurança, à interoperabilidade e à realidade operacional de cada instituição.</p>
-            </div>
-            <div class="feature-grid">
-                <article class="feature-card" data-reveal><span class="feature-card__icon"><svg class="icon"><use href="#icon-link"/></svg></span><div><small>Interoperabilidade</small><h3>Integração RNDS</h3><p>Soluções compatíveis com a Rede Nacional de Dados em Saúde.</p></div></article>
-                <article class="feature-card" data-reveal><span class="feature-card__icon"><svg class="icon"><use href="#icon-lock"/></svg></span><div><small>Proteção de dados</small><h3>Conformidade LGPD</h3><p>Privacidade e segurança consideradas em todas as etapas do produto.</p></div></article>
-                <article class="feature-card" data-reveal><span class="feature-card__icon"><svg class="icon"><use href="#icon-layers"/></svg></span><div><small>Ecossistema público</small><h3>SUS Digital</h3><p>Conectividade com plataformas, padrões e serviços de saúde digital.</p></div></article>
-                <article class="feature-card" data-reveal><span class="feature-card__icon"><svg class="icon"><use href="#icon-dna"/></svg></span><div><small>Conhecimento de domínio</small><h3>Especialização</h3><p>Experiência combinada em software, saúde e ciências da vida.</p></div></article>
-            </div>
-        </div>
-    </section>
-
-    <section class="section section--dark">
-        <div class="container safety-banner" data-reveal>
-            <div><span class="eyebrow">Seu próximo projeto</span><h2>Transforme um desafio complexo em uma solução clara.</h2><p>Conte o contexto, as integrações necessárias e o resultado esperado. A Webmatte ajuda a organizar o caminho técnico da ideia à entrega.</p></div>
-            <a class="button button--light" href="#contact">Vamos conversar <svg class="icon"><use href="#icon-arrow-right"/></svg></a>
-        </div>
-    </section>
-
-    <section class="section container faq-section" id="faq" aria-labelledby="faq-title">
-        <div class="section-heading section-heading--split" data-reveal>
-            <div><span class="eyebrow">Perguntas frequentes</span><h2 id="faq-title">Respostas diretas para começar.</h2></div>
-            <p>Se sua dúvida não estiver aqui, envie uma mensagem. Cada projeto é analisado de acordo com seu contexto.</p>
-        </div>
-        <div class="faq-list" data-reveal>
-            <details open>
-                <summary>Vocês fazem integração com a RNDS?<span aria-hidden="true"></span></summary>
-                <p>Sim. Desenvolvemos soluções integradas à Rede Nacional de Dados em Saúde, apoiando a interoperabilidade com o ecossistema de saúde digital do Brasil.</p>
-            </details>
-            <details>
-                <summary>Trabalham com prontuários eletrônicos?<span aria-hidden="true"></span></summary>
-                <p>Sim. Desenvolvemos e integramos sistemas de prontuário eletrônico do paciente e do cidadão, considerando normas, padrões e necessidades operacionais.</p>
-            </details>
-            <details>
-                <summary>Podem integrar equipamentos e sistemas hospitalares?<span aria-hidden="true"></span></summary>
-                <p>Sim. Integramos equipamentos médicos e laboratoriais a sistemas existentes para centralizar dados e tornar os processos mais eficientes.</p>
-            </details>
-            <details>
-                <summary>Atendem clínicas e laboratórios?<span aria-hidden="true"></span></summary>
-                <p>Sim. Criamos soluções para clínicas, laboratórios, hospitais, universidades e instituições de pesquisa em saúde e biotecnologia.</p>
-            </details>
-        </div>
-    </section>
-
-    <section class="section section--tinted contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="container">
-            <div class="section-heading section-heading--split" data-reveal>
-                <div><span class="eyebrow">Contato</span><h2 id="contact-title">Conte o que você precisa construir.</h2></div>
-                <p>Descreva brevemente o desafio. Retornaremos para entender o cenário e avaliar os próximos passos.</p>
-            </div>
-
-            <div class="contact-layout">
-                <aside class="contact-card" data-reveal>
-                    <span class="section-kicker">Webmatte Soluções Web</span>
-                    <h3>Estamos em Viamão e trabalhamos conectados ao seu contexto.</h3>
-                    <p>Atendimento para projetos em saúde, pesquisa, biotecnologia e transformação digital.</p>
-                    <address>
-                        <a href="https://maps.google.com/?q=Rua+Vinte+e+Cinco+de+Janeiro+78+Viamao+RS" target="_blank" rel="noreferrer"><svg class="icon"><use href="#icon-pin"/></svg><span>Rua Vinte e Cinco de Janeiro, 78<br>Viamão — RS</span></a>
-                        <a href="tel:+5551985755997"><svg class="icon"><use href="#icon-phone"/></svg><span>(51) 98575-5997</span></a>
-                        <a href="mailto:contato@webmatte.com.br"><svg class="icon"><use href="#icon-mail"/></svg><span>contato@webmatte.com.br</span></a>
-                        <a href="https://wa.me/5551985755997" target="_blank" rel="noreferrer"><svg class="icon"><use href="#icon-whatsapp"/></svg><span>Conversar pelo WhatsApp</span></a>
-                    </address>
-                </aside>
-
-                <div class="form-card" data-reveal>
-                    <div class="form-card__heading"><span>Nova mensagem</span><strong>Fale com nossa equipe</strong></div>
-                    <div id="formMessage" class="form-message" role="status" aria-live="polite" hidden></div>
-                    <form id="contactForm" action="https://api.web3forms.com/submit" method="post">
-                        <input type="hidden" name="access_key" value="08339c73-f40f-46b6-8fa4-a8a920bb41d5">
-                        <input type="hidden" name="subject" value="Contato — Webmatte Soluções Web">
-                        <input type="hidden" name="from_name" value="Site Webmatte">
-                        <input class="form-honeypot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-label="Não preencher" aria-hidden="true">
-                        <div class="form-grid">
-                            <label><span>Nome</span><input id="name" name="name" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required></label>
-                            <label><span>E-mail</span><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@empresa.com.br" required></label>
-                            <label class="form-field--full"><span>Telefone</span><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></label>
-                            <label class="form-field--full"><span>Mensagem</span><textarea id="message" name="message" rows="5" placeholder="Conte um pouco sobre o projeto, o desafio ou a integração necessária." required></textarea></label>
-                        </div>
-                        <div class="form-card__footer">
-                            <p>Ao enviar, você autoriza o uso dos dados informados para o retorno desta solicitação.</p>
-                            <button class="button button--primary" id="submitButton" type="submit">Enviar mensagem <svg class="icon"><use href="#icon-arrow-right"/></svg></button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
-    <div class="site-footer__inner">
-        <div>
-            <a class="global-brand global-brand--footer" href="#inicio" aria-label="Webmatte Soluções Web — início">
-                <img class="global-brand__logo" src="assets/img/logo_transparent_background.png" alt="Webmatte Soluções Web">
-            </a>
-            <p>Software, interoperabilidade e produtos digitais para saúde, biotecnologia e pesquisa.</p>
-            <span class="site-footer__context">Tecnologia com propósito</span>
-        </div>
-        <div><strong>Navegação</strong><a href="#services">Serviços</a><a href="#about">Quem somos</a><a href="#diferenciais">Diferenciais</a><a href="#faq">FAQ</a></div>
-        <div><strong>Produtos</strong><a href="/aprender-libras/">Aprender LIBRAS (apps)</a><a href="/consulta-cep/">Consulta CEP</a></div>
-        <div><strong>Contato</strong><a href="mailto:contato@webmatte.com.br">E-mail</a><a href="tel:+5551985755997">Telefone</a><a href="https://wa.me/5551985755997" target="_blank" rel="noreferrer">WhatsApp</a><a href="#contact">Enviar mensagem</a></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" aria-label="Webmatte Soluções Web — início"><img src="/assets/img/logo_transparent_background.png" alt="Webmatte Soluções Web" style="height:34px"></a>
+        <p>Tecnologia com propósito: saúde, aplicativos e jogos que conectam pessoas.</p>
+      </div>
+      <nav aria-label="Frentes"><strong>Frentes</strong>
+        <a href="/healthtech/">Healthtech</a>
+        <a href="https://play.google.com/store/apps/dev?id=5375128912520051058" target="_blank" rel="noopener">Apps na Google Play</a>
+        <a href="https://studio.webmatte.com.br/">Games Studio</a>
+      </nav>
+      <nav aria-label="Ferramentas"><strong>Ferramentas</strong>
+        <a href="/aprender-libras/">Aprender LIBRAS</a>
+        <a href="/consulta-cep/">Consulta CEP</a>
+      </nav>
+      <nav aria-label="Contato"><strong>Contato</strong>
+        <a href="mailto:contato@webmatte.com.br">E-mail</a>
+        <a href="tel:+5551985755997">Telefone</a>
+        <a href="https://wa.me/5551985755997" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#contato">Enviar mensagem</a>
+      </nav>
     </div>
-    <div class="site-footer__bottom"><span>© <span data-current-year>2026</span> Webmatte Soluções Web.</span><span>Viamão — Rio Grande do Sul · Brasil</span></div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Webmatte Soluções Web. Todos os direitos reservados.</span>
+      <span>Viamão — Rio Grande do Sul · Brasil</span>
+    </div>
+  </div>
 </footer>
 
-<a class="whatsapp-button" href="https://wa.me/5551985755997?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noreferrer" aria-label="Conversar com a Webmatte pelo WhatsApp">
-    <svg class="icon"><use href="#icon-whatsapp"/></svg><span>Fale conosco</span>
+<a class="whatsapp-float" href="https://wa.me/5551985755997?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Webmatte." target="_blank" rel="noopener" aria-label="Conversar com a Webmatte pelo WhatsApp">
+  <svg class="icon"><use href="#i-whatsapp"/></svg><span>Fale conosco</span>
 </a>
 
-<div vw class="enabled" aria-hidden="true">
-    <div vw-access-button class="active"></div>
-    <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+<div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
 </div>
 
-<script src="js/scripts.js" defer></script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const key = 'webmatte-theme-v1';
+
+  // Tema
+  document.querySelector('.theme-toggle').addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem(key, next); } catch (_) {}
+  });
+
+  // Menu mobile
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('top-nav');
+  toggle.addEventListener('click', () => {
+    const open = nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('is-open'); toggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Header ao rolar
+  const header = document.querySelector('.site-header');
+  const onScroll = () => header.classList.toggle('is-scrolled', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // Animação de entrada
+  const items = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+    }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+    items.forEach(el => io.observe(el));
+  } else { items.forEach(el => el.classList.add('is-visible')); }
+
+  // Ano atual
+  document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
+
+  // Imagem de jogo indisponível: mantém o fundo do card
+  document.querySelectorAll('.game__art img').forEach(img => img.addEventListener('error', () => img.remove()));
+
+  // Formulário (Web3Forms)
+  const form = document.getElementById('contactForm');
+  const msg = document.getElementById('formMessage');
+  const btn = document.getElementById('submitButton');
+  const area = document.getElementById('formArea');
+  const subject = document.getElementById('formSubject');
+  const show = (text, ok) => { msg.hidden = false; msg.textContent = text; msg.className = 'form-message ' + (ok ? 'ok' : 'err'); };
+
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    subject.value = `Contato (${area.value}) — Webmatte Soluções Web`;
+    btn.disabled = true; const label = btn.innerHTML; btn.textContent = 'Enviando…';
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      });
+      const data = await res.json();
+      if (res.ok && data.success) { show('Mensagem enviada! Retornaremos em breve.', true); form.reset(); }
+      else { show(data.message || 'Não foi possível enviar. Tente novamente ou fale pelo WhatsApp.', false); }
+    } catch (_) {
+      show('Falha de conexão. Tente novamente ou escreva para contato@webmatte.com.br.', false);
+    } finally { btn.disabled = false; btn.innerHTML = label; }
+  });
+})();
+</script>
 <script src="https://vlibras.gov.br/app/vlibras-plugin.js" defer></script>
+<script>addEventListener('load', () => { if (window.VLibras) new window.VLibras.Widget('https://vlibras.gov.br/app'); });</script>
 </body>
 </html>
