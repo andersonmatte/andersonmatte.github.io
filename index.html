@@ -49,13 +49,23 @@
       "areaServed": "BR",
       "sameAs": [
         "https://studio.webmatte.com.br/",
-        "https://play.google.com/store/apps/dev?id=5375128912520051058"
+        "https://play.google.com/store/apps/dev?id=5375128912520051058",
+        "https://teuterreiro.com.br/"
       ],
       "department": [
         { "@type": "Organization", "name": "Webmatte Healthtech", "url": "https://webmatte.com.br/healthtech/" },
         { "@type": "Organization", "name": "Webmatte Apps", "url": "https://play.google.com/store/apps/dev?id=5375128912520051058" },
         { "@type": "Organization", "name": "Webmatte Games Studio", "url": "https://studio.webmatte.com.br/" }
       ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Teu Terreiro",
+      "url": "https://teuterreiro.com.br/",
+      "operatingSystem": "Android",
+      "applicationCategory": "LifestyleApplication",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=br.com.teuterreiro",
+      "publisher": { "@id": "https://webmatte.com.br/#organization" }
     },
     {
       "@type": "WebSite",
@@ -204,21 +214,54 @@ p{margin:0}
 .service-list small{color:#aee3e8;font-size:.84rem}
 
 /* Apps */
-.app-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.app-group{padding:26px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line)}
-.app-group h3{font-size:1.1rem;display:flex;align-items:center;gap:10px;margin-bottom:16px}
-.app-group h3 .badge{width:36px;height:36px;border-radius:10px;display:grid;place-items:center}
-.app-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.app-list a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:12px;text-decoration:none;font-weight:500;transition:background .2s}
-.app-list a:hover{background:var(--apps-soft)}
-.app-list a .icon{width:16px;height:16px;color:var(--muted)}
-.section-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:22px 26px;border-radius:var(--radius);border:1px dashed var(--line)}
-.section-cta p{color:var(--muted)}
-.play-btn{display:inline-flex;align-items:center;gap:12px;padding:10px 20px;border-radius:14px;background:#111;color:#fff;text-decoration:none}
-[data-theme="dark"] .play-btn{background:#fff;color:#111}
-.play-btn small{display:block;font-size:.66rem;letter-spacing:.08em;opacity:.8}
+.apps-wrap{border-radius:28px;padding:48px;background:linear-gradient(160deg,#081a3d,#0a1230 55%,#0d0f24);color:#e6ecff;position:relative;overflow:hidden}
+.apps-wrap::before{content:"";position:absolute;inset:-45% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,rgba(47,95,224,.38),transparent 60%)}
+.apps-wrap::after{content:"";position:absolute;inset:auto auto -50% -10%;width:520px;height:520px;background:radial-gradient(circle,rgba(43,179,192,.18),transparent 60%)}
+.apps-wrap > *{position:relative;z-index:1}
+.apps-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
+.apps-head .eyebrow{color:#8fb0ff}
+.apps-head h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-top:14px;color:#fff}
+.apps-head h2 span{background:linear-gradient(90deg,#7ea2ff,#5fd0db);-webkit-background-clip:text;background-clip:text;color:transparent}
+.apps-head p{color:#aebadb;max-width:50ch;margin-top:10px}
+.play-btn{display:inline-flex;align-items:center;gap:12px;padding:10px 20px;border-radius:14px;background:#fff;color:#0b1430;text-decoration:none;transition:transform .15s}
+.play-btn:hover{transform:translateY(-1px)}
+.play-btn small{display:block;font-size:.66rem;letter-spacing:.08em;opacity:.7}
 .play-btn strong{display:block;font-size:1.05rem;line-height:1.1}
 .play-btn svg{width:22px;height:22px;fill:currentColor}
+
+/* Destaque: Teu Terreiro */
+.featured{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding:34px;border-radius:24px;background:linear-gradient(135deg,#072e1d,#0b4a2e 60%,#0f5c38);border:1px solid rgba(255,255,255,.12);margin-bottom:36px;overflow:hidden;position:relative}
+.featured::after{content:"";position:absolute;right:-80px;bottom:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(242,182,50,.22),transparent 65%)}
+.featured > *{position:relative;z-index:1}
+.featured__tag{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#f2c35a;background:rgba(242,182,50,.12);border:1px solid rgba(242,182,50,.3);padding:6px 12px;border-radius:999px}
+.featured__id{display:flex;align-items:center;gap:16px;margin:18px 0 14px}
+.featured__id img{width:64px;height:64px;border-radius:16px;box-shadow:0 8px 20px -6px rgba(0,0,0,.5)}
+.featured__id h3{font-size:1.75rem;color:#fff}
+.featured__id small{color:#a9d8bd;font-size:.92rem}
+.featured p{color:#cfe8da}
+.featured ul{list-style:none;padding:0;margin:20px 0 26px;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.featured li{display:flex;gap:10px;font-size:.93rem;color:#e6f4ec}
+.featured li::before{content:"";width:7px;height:7px;border-radius:50%;background:#f2c35a;margin-top:.6em;flex:none}
+.featured__actions{display:flex;flex-wrap:wrap;gap:12px}
+.featured__actions .button{background:#f2c35a;color:#1f1706}
+.featured__actions .button--line{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.featured__shot{justify-self:center;width:min(100%,250px);aspect-ratio:9/19;border-radius:28px;overflow:hidden;border:6px solid #0a0f0c;background:#0a2a1b;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);transform:rotate(3deg)}
+.featured__shot img{width:100%;height:100%;object-fit:cover}
+
+/* Cards de apps */
+.app-cat{display:flex;align-items:center;gap:12px;margin:8px 0 14px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8fb0ff}
+.app-cat::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.1)}
+.app-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:26px}
+.app-card{display:flex;flex-direction:column;gap:14px;padding:20px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);text-decoration:none;color:inherit;transition:transform .25s,border-color .25s,background .25s}
+.app-card:hover{transform:translateY(-4px);border-color:rgba(126,162,255,.6);background:rgba(255,255,255,.08)}
+.app-card__icon{width:60px;height:60px;border-radius:16px;overflow:hidden;display:grid;place-items:center;font-weight:800;font-size:1.3rem;color:#fff;background:linear-gradient(135deg,var(--a1,#2f5fe0),var(--a2,#5fd0db));box-shadow:0 8px 18px -8px rgba(0,0,0,.6)}
+.app-card__icon img{width:100%;height:100%;object-fit:cover}
+.app-card h3{font-size:1.05rem;color:#fff}
+.app-card p{font-size:.88rem;color:#aebadb;line-height:1.5}
+.app-card__foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-size:.8rem;font-weight:600;color:#8fb0ff}
+.app-card__foot .icon{width:16px;height:16px}
+.apps-note{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:10px;padding:18px 22px;border-radius:18px;border:1px dashed rgba(255,255,255,.18);color:#aebadb;font-size:.95rem}
+.apps-note a{color:#f2c35a;font-weight:600;text-decoration:none}
 
 /* Games */
 .games-wrap{border-radius:28px;padding:48px;background:#0b0613;color:#efe9ff;position:relative;overflow:hidden}
@@ -308,7 +351,9 @@ p{margin:0}
 /* Responsive */
 @media (max-width:980px){
   .hero__inner,.health-band,.about,.contact{grid-template-columns:1fr}
-  .fronts,.app-groups,.game-grid{grid-template-columns:1fr 1fr}
+  .fronts,.app-grid,.game-grid{grid-template-columns:1fr 1fr}
+  .featured{grid-template-columns:1fr}
+  .featured__shot{display:none}
   .footer-grid{grid-template-columns:1fr 1fr}
   .hero__chip:nth-child(n){margin-left:0}
 }
@@ -318,9 +363,10 @@ p{margin:0}
   .top-nav a{padding:12px}
   .menu-toggle{display:inline-grid}
   .theme-toggle{margin-left:auto}
-  .fronts,.app-groups,.game-grid,.tools,.service-list,.form-grid{grid-template-columns:1fr}
+  .fronts,.app-grid,.game-grid,.tools,.service-list,.form-grid,.featured ul{grid-template-columns:1fr}
   .section{padding:72px 0}
-  .health-band,.games-wrap{padding:30px 22px}
+  .health-band,.games-wrap,.apps-wrap{padding:30px 22px}
+  .featured{padding:24px 20px}
   .whatsapp-float span{display:none}
 }
 </style>
@@ -396,7 +442,7 @@ p{margin:0}
         </a>
         <a class="hero__chip t-apps" href="#apps">
           <span class="badge"><svg class="icon"><use href="#i-mobile"/></svg></span>
-          <span><strong>Apps</strong><small>10 aplicativos na Google Play</small></span>
+          <span><strong>Apps</strong><small>Saúde, estudo, ferramentas e comunidade</small></span>
           <svg class="icon arrow"><use href="#i-arrow"/></svg>
         </a>
         <a class="hero__chip t-games" href="https://studio.webmatte.com.br/">
@@ -441,8 +487,8 @@ p{margin:0}
           <ul>
             <li>Saúde e bem-estar</li>
             <li>Educação, idiomas e LIBRAS</li>
-            <li>Produtividade e rotina</li>
-            <li>Disponíveis na Google Play</li>
+            <li>Ferramentas: CEP, QR Code, PDF e obra</li>
+            <li>Teu Terreiro: gestão para terreiros</li>
           </ul>
           <a class="front__link" href="#apps">Ver aplicativos <svg class="icon"><use href="#i-arrow"/></svg></a>
           <span class="front__url">Google Play · Webmatte</span>
@@ -489,48 +535,123 @@ p{margin:0}
   </section>
 
   <!-- APPS -->
-  <section class="section section--alt" id="apps" aria-labelledby="apps-title">
+  <section class="section" id="apps" aria-labelledby="apps-title" style="padding-bottom:0">
     <div class="container">
-      <div class="section-heading" data-reveal>
-        <span class="eyebrow" style="color:var(--apps)">Apps</span>
-        <h2 id="apps-title">Aplicativos que cabem na rotina.</h2>
-        <p>Ferramentas práticas para acompanhar a saúde, aprender algo novo e organizar o dia — todas publicadas pela Webmatte na Google Play.</p>
-      </div>
+      <div class="apps-wrap" data-reveal>
+        <div class="apps-head">
+          <div>
+            <span class="eyebrow">Webmatte Apps</span>
+            <h2 id="apps-title">Aplicativos que <span>cabem na rotina.</span></h2>
+            <p>Ferramentas práticas para cuidar da saúde, aprender algo novo e resolver tarefas do dia a dia — da sua rotina à sua comunidade.</p>
+          </div>
+          <a class="play-btn" href="https://play.google.com/store/apps/dev?id=5375128912520051058" target="_blank" rel="noopener" aria-label="Ver todos os apps na Google Play">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l10.6-9.2a.8.8 0 0 0 0-1.2L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
+            <span><small>VER TODOS NO</small><strong>Google Play</strong></span>
+          </a>
+        </div>
 
-      <div class="app-groups">
-        <div class="app-group t-apps" data-reveal>
-          <h3><span class="badge"><svg class="icon"><use href="#i-heart"/></svg></span>Saúde e bem-estar</h3>
-          <ul class="app-list">
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.minhajornadaglp1" target="_blank" rel="noopener">Minha Jornada GLP-1 <svg class="icon"><use href="#i-external"/></svg></a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.calendariomenstrual" target="_blank" rel="noopener">Calendário Menstrual <svg class="icon"><use href="#i-external"/></svg></a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.registrosono" target="_blank" rel="noopener">Registro de Sono <svg class="icon"><use href="#i-external"/></svg></a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.respiracaoguiada" target="_blank" rel="noopener">Respiração Guiada <svg class="icon"><use href="#i-external"/></svg></a></li>
-          </ul>
-        </div>
-        <div class="app-group t-apps" data-reveal>
-          <h3><span class="badge"><svg class="icon"><use href="#i-book"/></svg></span>Educação e idiomas</h3>
-          <ul class="app-list">
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.andersonmatte.librasparatodos" target="_blank" rel="noopener">Libras Para Todos <svg class="icon"><use href="#i-external"/></svg></a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.italianopertutti" target="_blank" rel="noopener">Italiano Per Tutti <svg class="icon"><use href="#i-external"/></svg></a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.jogodasbandeiras" target="_blank" rel="noopener">Jogo das Bandeiras <svg class="icon"><use href="#i-external"/></svg></a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.ajornadadegonzo" target="_blank" rel="noopener">A Jornada de Gonzo <svg class="icon"><use href="#i-external"/></svg></a></li>
-          </ul>
-        </div>
-        <div class="app-group t-apps" data-reveal>
-          <h3><span class="badge"><svg class="icon"><use href="#i-check"/></svg></span>Produtividade e rotina</h3>
-          <ul class="app-list">
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.alertainteligente" target="_blank" rel="noopener">Alerta Inteligente <svg class="icon"><use href="#i-external"/></svg></a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=br.com.webmatte.registropresenca" target="_blank" rel="noopener">Registro de Presença <svg class="icon"><use href="#i-external"/></svg></a></li>
-          </ul>
-        </div>
-      </div>
+        <!-- Produto em destaque -->
+        <article class="featured" id="teu-terreiro" aria-labelledby="tt-title">
+          <div>
+            <span class="featured__tag">★ Produto em destaque</span>
+            <div class="featured__id">
+              <img src="https://teuterreiro.com.br/img/icone-192.webp" alt="" width="64" height="64" loading="lazy">
+              <div><h3 id="tt-title">Teu Terreiro</h3><small>Tradição, comunidade e organização em um só lugar</small></div>
+            </div>
+            <p>Gestão completa para terreiros e comunidades de matriz africana: membros, agenda, avisos, contribuições, mensalidades e o caixa da casa — com transparência para todos.</p>
+            <ul>
+              <li>Membros, funções e convites</li>
+              <li>Agenda de giras e festas</li>
+              <li>Avisos e obrigações</li>
+              <li>Contribuições e mensalidades</li>
+              <li>Entradas, saídas e saldo</li>
+              <li>Relatórios em PDF</li>
+            </ul>
+            <div class="featured__actions">
+              <a class="button" href="https://teuterreiro.com.br/" target="_blank" rel="noopener">Conhecer o Teu Terreiro <svg class="icon"><use href="#i-external"/></svg></a>
+              <a class="button button--line" href="https://play.google.com/store/apps/details?id=br.com.teuterreiro" target="_blank" rel="noopener">Baixar na Google Play</a>
+            </div>
+          </div>
+          <div class="featured__shot"><img src="https://teuterreiro.com.br/img/tela-01.webp" alt="Tela do aplicativo Teu Terreiro" loading="lazy"></div>
+        </article>
 
-      <div class="section-cta" data-reveal>
-        <p>Veja todos os aplicativos, avaliações e novidades na página de desenvolvedor.</p>
-        <a class="play-btn" href="https://play.google.com/store/apps/dev?id=5375128912520051058" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l10.6-9.2a.8.8 0 0 0 0-1.2L5 2.2c-.5-.2-1 .1-1 .6Z"/></svg>
-          <span><small>DISPONÍVEL NO</small><strong>Google Play</strong></span>
-        </a>
+        <div class="app-cat">Saúde e bem-estar</div>
+        <div class="app-grid">
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.webmatte.minhajornadaglp1" target="_blank" rel="noopener" style="--a1:#2bb3c0;--a2:#2f5fe0">
+            <span class="app-card__icon" data-initials="GLP"><img src="https://play-lh.googleusercontent.com/Rmrsca9WagNeyk9XMOB_WAtiEig8m-3VwFGaS9nU6hEZpI4BqGuDqK2c6FUEKGn0KTqYfh-T67sBi9faa3L-eQ=w240-h480" alt="" loading="lazy"></span>
+            <h3>Minha Jornada GLP-1</h3><p>Aplicações, peso, hidratação e sintomas do tratamento em um só lugar.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.webmatte.calendariomenstrual" target="_blank" rel="noopener" style="--a1:#e2557f;--a2:#a64bd6">
+            <span class="app-card__icon" data-initials="CM"><img src="https://play-lh.googleusercontent.com/WICojdNXpYVvqJAS6ivdBaiKGvY3Gmq5nFu43WknkCH3fwyMVYadVHwjsYgEfJq5bVdx3l4JkScLfjGO0hDo=w240-h480" alt="" loading="lazy"></span>
+            <h3>Calendário Menstrual</h3><p>Registre ciclo, sintomas e humor, com previsão do próximo período. Offline.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.webmatte.registrosono" target="_blank" rel="noopener" style="--a1:#3b3fb8;--a2:#6d3ad6">
+            <span class="app-card__icon" data-initials="RS"><img src="https://play-lh.googleusercontent.com/4t38sShu9KYbnB4TEO5pigFDgBnjuOhOTEqHV22L7a3CJ4f1Kk0eO_i4cQxSI_82ZZdzyUWTuHDXhztcGWyK0Q=w240-h480" alt="" loading="lazy"></span>
+            <h3>Registro de Sono</h3><p>Anote horários, avalie seu descanso e acompanhe a evolução das noites.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.webmatte.respiracaoguiada" target="_blank" rel="noopener" style="--a1:#2bb3c0;--a2:#38c487">
+            <span class="app-card__icon" data-initials="RG"><img src="https://play-lh.googleusercontent.com/rFUi9Mml84_4ss4zUA_toNCgKJmObH7qXrKwrLcmFS3WA3ScE0t3hp5ukmw3YipQb20_cXrS9QfuhQdU-z0J=w240-h480" alt="" loading="lazy"></span>
+            <h3>Respiração Guiada</h3><p>Exercícios 4-4-4, 4-7-8 e 5-5 com animações e sons ambiente.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+        </div>
+
+        <div class="app-cat">Aprendizado e organização</div>
+        <div class="app-grid">
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.andersonmatte.librasparatodos" target="_blank" rel="noopener" style="--a1:#2f5fe0;--a2:#5fd0db">
+            <span class="app-card__icon" data-initials="LP"><img src="https://play-lh.googleusercontent.com/BrxLB_JFonBUaSgxewnvgVtPK456ahOYwRXJZGx-47XyYD8u8AqrWJGZ7VCp00KNxfmttTF4D8O6GVa0q3aXWA=w240-h480" alt="" loading="lazy"></span>
+            <h3>Libras Para Todos</h3><p>Alfabeto, números, dicionário e teclado em LIBRAS.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.webmatte.italianopertutti" target="_blank" rel="noopener" style="--a1:#1f9d55;--a2:#d6453d">
+            <span class="app-card__icon" data-initials="IT"><img src="https://play-lh.googleusercontent.com/2cHPiisJCBd-A1VsQxQvKioekpYON4q8ewfnWSUf48wVb3GDpPfNcu4J4Dwyb0qDh_Fxo3LUDzharqj1d5GthA=w240-h480" alt="" loading="lazy"></span>
+            <h3>Italiano Per Tutti</h3><p>172 lições ilustradas de italiano em seis módulos.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.webmatte.alertainteligente" target="_blank" rel="noopener" style="--a1:#f2a532;--a2:#e2557f">
+            <span class="app-card__icon" data-initials="AI"><img src="https://play-lh.googleusercontent.com/7BvjpB69ekc-AI9srCaiVHcNW8eMS_dI_MVSEs5mjuZKRa3RJdCTlF_M79uJ1a8iHLK_BtNU8GAbg9zyuv30ssY=w240-h480" alt="" loading="lazy"></span>
+            <h3>Alerta Inteligente</h3><p>Lembretes de água, remédios e autocuidado, sem precisar de conta.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.webmatte.registropresenca" target="_blank" rel="noopener" style="--a1:#2f5fe0;--a2:#6d3ad6">
+            <span class="app-card__icon" data-initials="RP"><img src="https://play-lh.googleusercontent.com/WDXAEEGFc-SJ5e5xB9KT-UAZJyqQD60v-pCa-pHYDmel99YFweUSd3RGD4UwuIS-Vsmw-vFCxrguZvtCgGCfq3w=w240-h480" alt="" loading="lazy"></span>
+            <h3>Registro de Presença</h3><p>Listas de presença por evento, com exportação dos participantes.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+        </div>
+
+        <div class="app-cat">Ferramentas úteis</div>
+        <div class="app-grid">
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.webmatte.tijolometro" target="_blank" rel="noopener" style="--a1:#e0703a;--a2:#b8452a">
+            <span class="app-card__icon" data-initials="TJ"><img src="https://play-lh.googleusercontent.com/m4il-_X1dDlnN0baAnvCHeJ06xENflwMkJU8t6Yc_ky8DFWwOUCu15zZQlqaQi8beq_qWiudngwruy5riJ9cPQ=w240-h480" alt="" loading="lazy"></span>
+            <h3>Tijolômetro</h3><p>Calcule quantos tijolos sua obra precisa, já com margem para perdas.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.andersonmatte.buscacep" target="_blank" rel="noopener" style="--a1:#1d8fd1;--a2:#0b5f9a">
+            <span class="app-card__icon" data-initials="CEP"><img src="https://play-lh.googleusercontent.com/HrggSm0K-kSbAvucsDVUPiOWlgvb8g5WBVKTVSleRPJ0MYp52itGquvqaEoQ8t-hhRCNjJZyGvNeepHt9HlW5uo=w240-h480" alt="" loading="lazy"></span>
+            <h3>Busca Endereço e CEP</h3><p>Consulte CEPs e endereços e salve favoritos para usar offline.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="app-card" href="https://play.google.com/store/apps/details?id=br.com.andersonmatte.qrcode" target="_blank" rel="noopener" style="--a1:#3a3f4b;--a2:#111318">
+            <span class="app-card__icon" data-initials="QR"><img src="https://play-lh.googleusercontent.com/n6aErUdRxGFCd8PctMiHadJCV-d3HASXTjXAURU7Jozs8ac87SqHFOlMRl_1VA3pITLKKt5dIVUuhS_N3xdroA=w240-h480" alt="" loading="lazy"></span>
+            <h3>Leitor de QR Code</h3><p>Leia QR Codes e códigos de barras e abra o resultado no navegador.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+          <!-- TODO: trocar pelo link direto do app (details?id=...) -->
+          <a class="app-card" href="https://play.google.com/store/search?q=Image%20To%20PDF%20Webmatte&amp;c=apps" target="_blank" rel="noopener" style="--a1:#9b6cf0;--a2:#6d3ad6">
+            <span class="app-card__icon" data-initials="PDF">PDF</span>
+            <h3>Image To PDF</h3><p>Transforme fotos e imagens em arquivos PDF direto no celular.</p>
+            <span class="app-card__foot">Google Play <svg class="icon"><use href="#i-external"/></svg></span>
+          </a>
+        </div>
+
+        <div class="apps-note">
+          <span>Procurando jogos como <strong>A Jornada de Gonzo</strong> e <strong>Jogo das Bandeiras</strong>?</span>
+          <a href="#games">Eles estão no Games Studio ↓</a>
+        </div>
       </div>
     </div>
   </section>
@@ -569,8 +690,8 @@ p{margin:0}
   <section class="section section--alt" id="ferramentas" aria-labelledby="tools-title" style="padding-block:72px">
     <div class="container">
       <div class="section-heading" data-reveal style="margin-bottom:32px">
-        <span class="eyebrow">Ferramentas gratuitas</span>
-        <h2 id="tools-title" style="font-size:clamp(1.6rem,3vw,2.1rem)">Também na Web.</h2>
+        <span class="eyebrow">Na Web</span>
+        <h2 id="tools-title" style="font-size:clamp(1.6rem,3vw,2.1rem)">Ferramentas online gratuitas.</h2>
       </div>
       <div class="tools">
         <a class="tool" href="/aprender-libras/" data-reveal>
@@ -673,7 +794,8 @@ p{margin:0}
         <a href="https://play.google.com/store/apps/dev?id=5375128912520051058" target="_blank" rel="noopener">Apps na Google Play</a>
         <a href="https://studio.webmatte.com.br/">Games Studio</a>
       </nav>
-      <nav aria-label="Ferramentas"><strong>Ferramentas</strong>
+      <nav aria-label="Produtos"><strong>Produtos</strong>
+        <a href="https://teuterreiro.com.br/" target="_blank" rel="noopener">Teu Terreiro</a>
         <a href="/aprender-libras/">Aprender LIBRAS</a>
         <a href="/consulta-cep/">Consulta CEP</a>
       </nav>
@@ -741,7 +863,10 @@ p{margin:0}
   document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 
   // Imagem de jogo indisponível: mantém o fundo do card
-  document.querySelectorAll('.game__art img').forEach(img => img.addEventListener('error', () => img.remove()));
+  document.querySelectorAll('.game__art img, .featured__shot img').forEach(img => img.addEventListener('error', () => img.remove()));
+  document.querySelectorAll('.app-card__icon img, .featured__id img').forEach(img => img.addEventListener('error', () => {
+    const box = img.parentElement; img.remove(); if (box.dataset.initials) box.textContent = box.dataset.initials;
+  }));
 
   // Formulário (Web3Forms)
   const form = document.getElementById('contactForm');
